@@ -1,0 +1,3 @@
+Welcome to the hs_hsc wiki!
+
+I swear I will update something very soon....
